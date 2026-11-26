@@ -12,8 +12,8 @@ A lightweight Windows Python prototype that uses a standard webcam and local com
 
 ## Repository Contents
 
-* **`screen_shield.py`** — Full prototype including webcam detection, multi-monitor desktop blur, and lens obstruction checks.
-* **`detection_preview.py`** — Detection-only feed with bounding boxes (no screen blur), useful for testing camera angles and confidence thresholds.
+* **`screen_shield.py`** — Detection-only feed with bounding boxes (no screen blur), useful for testing camera angles and confidence thresholds.
+* **`full_protection.py`** — Full prototype including webcam detection, multi-monitor desktop blur, and lens obstruction checks.
 
 ---
 
@@ -30,9 +30,9 @@ A lightweight Windows Python prototype that uses a standard webcam and local com
    python -m pip install -r requirements.txt
    ```
 
-3. **Run the full screen shield:**
+3. **Run the full protection:**
    ```bash
-   python screen_shield.py
+   python full_protection.py
    ```
    *(On first run, `ultralytics` will automatically download the ~25 MB `yolov8s-worldv2.pt` weights file. Press **`Q`** in the preview window or **`Ctrl + C`** in the terminal to exit.)*
 
@@ -40,7 +40,7 @@ A lightweight Windows Python prototype that uses a standard webcam and local com
 
 ## Key Configuration Options
 
-Adjust the constants at the top of `screen_shield.py` to tune behavior for your lighting and hardware:
+Adjust the constants at the top of `full_protection.py` to tune behavior for your lighting and hardware:
 
 | Variable | Default | Purpose |
 | :--- | :--- | :--- |
